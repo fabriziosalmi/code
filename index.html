@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="it" data-base="">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-ezknHzfBqnyyfFwBQhwdtrceYFE/5CBkrHtYpi0rYCc='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f8f7f4">
+  <script>try{var k=localStorage.getItem("fab-skin")||localStorage.getItem("color-scheme");if(!k)k=window.matchMedia("(prefers-color-scheme: dark)").matches?"obsidian":"paper";var s=(k==="obsidian"||k==="dark")?"obsidian":(k==="eink"?"eink":"paper");document.documentElement.dataset.skin=s;var m=document.querySelector('meta[name="color-scheme"]'),t=document.querySelector('meta[name="theme-color"]');if(m)m.content=s==="obsidian"?"dark":"light";if(t)t.content=s==="obsidian"?"#0b0c0e":(s==="eink"?"#f4f3ee":"#f8f7f4");}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="FabGPT-Coder su code.fabriziosalmi.com: spazio dedicato ad analisi statica, audit deterministico e tooling air-gapped di Fabrizio Salmi. In preparazione.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://code.fabriziosalmi.com/">
+  <title>FabGPT-Coder | In preparazione</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="FabGPT-Coder | code.fabriziosalmi.com">
+  <meta property="og:description" content="Spazio dedicato ad analisi statica, audit deterministico e tooling air-gapped di Fabrizio Salmi. In preparazione.">
+  <meta property="og:url" content="https://code.fabriziosalmi.com/">
+  <meta property="og:site_name" content="FabGPT-Coder">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='45' fill='%2310a37f'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif'>F</text></svg>">
+  <style>
+    .composer-locked .composer-inner { opacity: .82; cursor: not-allowed; }
+    .composer-locked textarea[disabled] { cursor: not-allowed; color: var(--muted); -webkit-text-fill-color: var(--muted); }
+    .starter-pill.is-static { cursor: default; pointer-events: none; }
+    .starter-pill.is-link { text-decoration: none; color: inherit; }
+    .starter-pill.is-link:hover { border-color: var(--accent); color: var(--accent); }
+  </style>
+</head>
+<body class="is-empty">
+  <header class="topbar topbar-unified">
+    <div class="brand-wrap">
+      <a class="brand" id="brand-home" href="./" title="FabGPT-Coder">
+        <span class="brand-dot">F</span>
+        <span class="brand-name">FabGPT</span>
+      </a>
+      <details class="brand-switch">
+        <summary class="brand-tag" aria-label="Ecosistema FabGPT">Coder <span class="sw-caret" aria-hidden="true">▾</span></summary>
+        <div class="brand-menu" role="menu">
+          <a class="bm-item" role="menuitem" href="https://chat.fabriziosalmi.com/"><span class="bm-dot" aria-hidden="true"></span><span><strong>FAQ</strong><small>chat.fabriziosalmi.com ↗</small></span></a>
+          <span class="bm-item is-cur" role="menuitem"><span class="bm-dot on" aria-hidden="true"></span><span><strong>Coder</strong><small>code.fabriziosalmi.com</small></span></span>
+        </div>
+      </details>
+    </div>
+    <nav class="statnav topbar-links" aria-label="Sezioni">
+      <a href="./" class="on" aria-current="page" id="nav-code">Coder</a>
+      <a href="https://chat.fabriziosalmi.com/" id="nav-faq">Vai a FAQ</a>
+      <a href="https://chat.fabriziosalmi.com/tools/">Tools</a>
+      <a href="https://chat.fabriziosalmi.com/comandi/">Comandi</a>
+      <a href="https://github.com/fabriziosalmi/code" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+    <nav class="topnav" aria-label="Azioni rapide">
+      <button type="button" class="lang-btn" id="lang-toggle" aria-label="Switch language (IT / EN)" title="Switch to English (EN)">EN</button>
+      <button type="button" class="skin-btn" id="theme-toggle" aria-label="Cambia skin (Paper, Obsidian, E-Ink)" title="Tema: Paper (clicca per cambiare)">
+        <span class="skin-ic" id="skin-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="chat" class="chat" aria-live="polite">
+    <section class="hero-card" id="hero-card" aria-label="Panoramica">
+      <h1 id="hero-h1">Il motore per il codice <em>in preparazione.</em></h1>
+      <p class="hero-sub" id="hero-sub">Analisi statica, audit deterministico, Bash security e tooling air-gapped. In arrivo.</p>
+    </section>
+  </main>
+
+  <footer class="composer composer-locked">
+    <form id="composer-form" class="composer-inner" autocomplete="off">
+      <textarea id="input" rows="1" placeholder="In costruzione · questo spazio non e ancora attivo" aria-label="Spazio in costruzione" disabled readonly></textarea>
+      <button id="send" type="submit" aria-label="Non attivo" disabled>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+      </button>
+    </form>
+    <div class="starter-grid" id="starter-grid" aria-label="Stato progetto">
+      <span class="starter-pill is-static">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        <span id="pill-1">100% air-gapped</span>
+      </span>
+      <span class="starter-pill is-static">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        <span id="pill-2">Zero allucinazioni</span>
+      </span>
+      <span class="starter-pill is-static">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        <span id="pill-3">In preparazione</span>
+      </span>
+      <a class="starter-pill is-link" href="https://chat.fabriziosalmi.com/">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        <span id="pill-4">Apri FabGPT-FAQ ↗</span>
+      </a>
+    </div>
+    <p class="composer-hint" id="composer-hint">Stato: anteprima statica · per domande e tool offline usa chat.fabriziosalmi.com</p>
+  </footer>
+
+  <script src="ui.js" defer></script>
+  <script src="ambient.js" defer></script>
+</body>
+</html>
