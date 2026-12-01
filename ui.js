@@ -24,10 +24,11 @@
     }
   };
 
-  function applySkin(skin) {
+  // `remember` is true only for a choice the visitor made: a first visit writes nothing.
+  function applySkin(skin, remember) {
     var s = SKINS.indexOf(skin) !== -1 ? skin : 'paper';
     document.documentElement.dataset.skin = s;
-    try { localStorage.setItem('fab-skin', s); } catch (e) {}
+    if (remember) { try { localStorage.setItem('fab-skin', s); } catch (e) {} }
     var meta = SKIN_META[s];
     var mScheme = document.querySelector('meta[name="color-scheme"]');
     var mTheme = document.querySelector('meta[name="theme-color"]');
@@ -47,7 +48,7 @@
     themeBtn.addEventListener('click', function () {
       var cur = document.documentElement.dataset.skin || 'paper';
       var next = SKINS[(SKINS.indexOf(cur) + 1) % SKINS.length];
-      applySkin(next);
+      applySkin(next, true);
     });
   }
 
@@ -82,10 +83,10 @@
     }
   };
 
-  function applyLang(lang) {
+  function applyLang(lang, remember) {
     var l = lang === 'en' ? 'en' : 'it';
     document.documentElement.lang = l;
-    try { localStorage.setItem('fab-lang', l); } catch (e) {}
+    if (remember) { try { localStorage.setItem('fab-lang', l); } catch (e) {} }
     var c = COPY[l];
     var btn = document.getElementById('lang-toggle');
     if (btn) { btn.textContent = c.toggle; btn.title = c.toggleTitle; }
@@ -118,7 +119,7 @@
   var langBtn = document.getElementById('lang-toggle');
   if (langBtn) {
     langBtn.addEventListener('click', function () {
-      applyLang(document.documentElement.lang === 'en' ? 'it' : 'en');
+      applyLang(document.documentElement.lang === 'en' ? 'it' : 'en', true);
     });
   }
 
