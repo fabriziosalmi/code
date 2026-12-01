@@ -1621,6 +1621,21 @@ dialog#cmdk::backdrop {
   .composer-hint { display: none; }
 }
 
+/* the privacy notice stays reachable on every screen, phones included */
+.legal-link {
+  margin: 6px auto 0;
+  text-align: center;
+  font-size: 12px;
+}
+.legal-link a {
+  display: inline-block;
+  padding: 4px 8px;
+  color: var(--text-dim);
+}
+.legal-link a:hover { color: var(--text); }
+
+body.is-empty .legal-link { order: 4; }
+
 /* ---------- diegetic animated SVG scenes (scenes.js) ---------- */
 .scene-card {
   position: relative;
