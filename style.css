@@ -1106,7 +1106,6 @@ a, button, input[type="checkbox"], select { touch-action: manipulation; }
   font: inherit;
   font-size: 16px;
   color: var(--text);
-  outline: none;
 }
 .ask-box-form input:focus {
   border-color: var(--accent);
@@ -1151,6 +1150,8 @@ a, button, input[type="checkbox"], select { touch-action: manipulation; }
 .search-box:focus-within {
   border-color: var(--accent);
   box-shadow: var(--ring);
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 .search-box svg {
   color: var(--text-dim);
@@ -1160,6 +1161,7 @@ a, button, input[type="checkbox"], select { touch-action: manipulation; }
   flex: 1;
   background: transparent;
   border: none;
+  /* slopless-disable-next-line VBC-913 -- focus is drawn on .search-box:focus-within */
   outline: none;
   font: inherit;
   font-size: 16px;
@@ -1404,6 +1406,10 @@ dialog#cmdk::backdrop {
   color: var(--text);
   font: inherit;
   font-size: 16px;
+}
+.cmdk-head input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 .cmdk-close {
   font: 600 11px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
