@@ -36,6 +36,7 @@
     if (mTheme) mTheme.content = meta.theme;
     var ic = document.getElementById('skin-icon');
     var btn = document.getElementById('theme-toggle');
+    // slopless-disable-next-line VBC-070 -- meta.svg is one of the constant icons in SKIN_META
     if (ic) ic.innerHTML = meta.svg;
     if (btn) btn.title = 'Tema: ' + meta.label + ' (clicca per cambiare)';
   }
@@ -91,6 +92,7 @@
     var btn = document.getElementById('lang-toggle');
     if (btn) { btn.textContent = c.toggle; btn.title = c.toggleTitle; }
     var h1 = document.getElementById('hero-h1');
+    // slopless-disable-next-line VBC-070 -- c.h1 is a constant string from COPY with an <em> in it
     if (h1) h1.innerHTML = c.h1;
     var sub = document.getElementById('hero-sub');
     if (sub) sub.textContent = c.sub;
